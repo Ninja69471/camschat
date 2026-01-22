@@ -1,0 +1,16 @@
+{
+	"name": "NetStatsText",
+	"plugin-id": "Text",
+	"sid": 7872346465716915,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 609621877919789
+		}
+	],
+	"effectTypes": []
+}

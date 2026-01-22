@@ -1,0 +1,194 @@
+{
+	"name": "Login events",
+	"events": [
+		{
+			"eventType": "comment",
+			"text": "Global variables."
+		},
+		{
+			"eventType": "variable",
+			"name": "MyNickname",
+			"type": "string",
+			"initialValue": "",
+			"comment": "Nickname used by the peer",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 2622484095485436
+		},
+		{
+			"eventType": "comment",
+			"text": "Initial setup."
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 6126620317071436
+				}
+			],
+			"actions": [
+				{
+					"type": "comment",
+					"text": "Textbox styling and settings."
+				},
+				{
+					"id": "set-max-length",
+					"objectClass": "NameTextBox",
+					"sid": 582133068877418,
+					"parameters": {
+						"max-length": "10"
+					}
+				},
+				{
+					"id": "set-focused",
+					"objectClass": "NameTextBox",
+					"sid": 9867701037124424
+				},
+				{
+					"id": "set-css-style",
+					"objectClass": "NameTextBox",
+					"sid": 247617220302790,
+					"parameters": {
+						"property-name": "\"font-family\"",
+						"value": "\"Silver\""
+					}
+				},
+				{
+					"id": "set-css-style",
+					"objectClass": "NameTextBox",
+					"sid": 706948530016417,
+					"parameters": {
+						"property-name": "\"background-color\"",
+						"value": "\"#FFF1E8\""
+					}
+				},
+				{
+					"type": "comment",
+					"text": "Button styling."
+				},
+				{
+					"id": "set-css-style",
+					"objectClass": "JoinButton",
+					"sid": 268996885985664,
+					"parameters": {
+						"property-name": "\"font-family\"",
+						"value": "\"Silver\""
+					}
+				},
+				{
+					"id": "set-css-style",
+					"objectClass": "JoinButton",
+					"sid": 388180381657741,
+					"parameters": {
+						"property-name": "\"background-color\"",
+						"value": "\"#00e1ff\""
+					}
+				},
+				{
+					"id": "set-css-style",
+					"objectClass": "JoinButton",
+					"sid": 999842098953788,
+					"parameters": {
+						"property-name": "\"border-radius\"",
+						"value": "\"8px\""
+					}
+				}
+			],
+			"sid": 2836949466833005,
+			"children": [
+				{
+					"eventType": "comment",
+					"text": "If multiplayer is not supported by this browser, indicate this on the login screen."
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "supports-multiplayer",
+							"objectClass": "Multiplayer",
+							"sid": 2198745088043849,
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "TitleText",
+							"sid": 4781376075840142,
+							"parameters": {
+								"text": "\"Multiplayer not supported\""
+							}
+						},
+						{
+							"id": "set-font-color",
+							"objectClass": "TitleText",
+							"sid": 2094524088918796,
+							"parameters": {
+								"color": "rgb(255, 0, 0)"
+							}
+						}
+					],
+					"sid": 1179364240431432
+				}
+			]
+		},
+		{
+			"eventType": "comment",
+			"text": "Make the 'Join' button disabled if the entered name is empty, so the user cannot try to join without first entering a name."
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-clicked",
+					"objectClass": "JoinButton",
+					"sid": 281406848246412
+				},
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 2494264979247668,
+					"parameters": {
+						"key": 13
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 387180040994233,
+					"parameters": {
+						"layout": "Game"
+					}
+				}
+			],
+			"sid": 2250300775226276,
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 809290107127657
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "JoinButton",
+					"sid": 508619073711347,
+					"parameters": {
+						"mode": "enabled"
+					}
+				}
+			],
+			"sid": 356322569644341
+		}
+	],
+	"sid": 369456852698414
+}

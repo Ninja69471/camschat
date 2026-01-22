@@ -1,0 +1,16 @@
+{
+	"name": "LogMessagesText",
+	"plugin-id": "Text",
+	"sid": 9807058034727936,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 107585068053868
+		}
+	],
+	"effectTypes": []
+}
